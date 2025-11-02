@@ -1,3 +1,17 @@
+<div align="center">
+Made with ❤️ by Nurul Aisyah
+</div>
+
+## 👤 Profil Mahasiswa
+
+| Atribut         | Keterangan            |
+| --------------- | --------------------- |
+| **Nama**        | Nurul Aisyah         |
+| **NIM**         | 312310476             |
+| **Kelas**       | TI.23.A.5             |
+| **Mata Kuliah** | Pemrograman Visual |
+
+# 📌 Tugas UTS
 # 🍰 Cakecute — Deployment & Setup Guide
 
 > Panduan instalasi & konfigurasi aplikasi **Cakecute**  
@@ -73,6 +87,8 @@ Berikut adalah penjelasan fungsi dari setiap tampilan (slide) pada aplikasi berb
 ---
 
 ### 🖼️ 1. Halaman Login
+<img width="987" height="423" alt="image" src="https://github.com/user-attachments/assets/7b165bf1-75b7-4b8d-85b7-5fc5ce789eff" />
+
 **Fungsi:**  
 Halaman ini berfungsi sebagai **gerbang utama** bagi pengguna untuk masuk ke sistem.  
 Pengguna harus memasukkan **username** dan **password** yang valid agar dapat mengakses aplikasi.  
@@ -87,6 +103,8 @@ Sistem akan memverifikasi kredensial ke database sebelum mengizinkan akses.
 ---
 
 ### 🏠 2. Dashboard
+<img width="1102" height="499" alt="image" src="https://github.com/user-attachments/assets/01b2bfe4-ac40-486d-a467-86fdf8fcb537" />
+
 **Fungsi:**  
 Dashboard berfungsi sebagai **halaman utama setelah login berhasil**, tempat pengguna melihat ringkasan sistem dan mengakses menu lain.  
 Dari sini, pengguna dapat masuk ke halaman **Role Management**, **User Management**, atau **Menu Management**.
@@ -97,21 +115,9 @@ Dari sini, pengguna dapat masuk ke halaman **Role Management**, **User Managemen
 - Biasanya admin akan masuk ke menu “Sistem Manager” untuk melakukan pengaturan.
 
 ---
+### 👩‍💻 3. User Management
+<img width="1023" height="528" alt="image" src="https://github.com/user-attachments/assets/37a70cda-170e-432f-b519-34f190562553" />
 
-### ⚙️ 3. Role Management
-**Fungsi:**  
-Halaman ini digunakan untuk **mengatur peran (role)** di dalam sistem.  
-Setiap role menentukan hak akses pengguna terhadap fitur tertentu.
-
-**Alur:**  
-1. Admin melihat daftar role yang sudah ada (misal: Admin, Developer, User).  
-2. Dapat menambah role baru dan menentukan hak aksesnya.  
-3. Role bisa diubah atau dihapus sesuai kebutuhan.  
-4. Data role disimpan di database agar sistem tahu batas akses tiap pengguna.
-
----
-
-### 👩‍💻 4. User Management
 **Fungsi:**  
 Digunakan untuk **mengelola data pengguna** sistem.  
 Admin dapat membuat, mengedit, menonaktifkan, atau menghapus akun pengguna.
@@ -124,7 +130,24 @@ Admin dapat membuat, mengedit, menonaktifkan, atau menghapus akun pengguna.
 
 ---
 
+### ⚙️ 4. Role Management
+<img width="1106" height="571" alt="image" src="https://github.com/user-attachments/assets/9ea5637a-e25b-425e-b496-32e3f50d5e29" />
+
+**Fungsi:**  
+Halaman ini digunakan untuk **mengatur peran (role)** di dalam sistem.  
+Setiap role menentukan hak akses pengguna terhadap fitur tertentu.
+
+**Alur:**  
+1. Admin melihat daftar role yang sudah ada (misal: Admin, Developer, User).  
+2. Dapat menambah role baru dan menentukan hak aksesnya.  
+3. Role bisa diubah atau dihapus sesuai kebutuhan.  
+4. Data role disimpan di database agar sistem tahu batas akses tiap pengguna.
+
+---
+
 ### 🧩 5. Menu Management
+<img width="1096" height="568" alt="image" src="https://github.com/user-attachments/assets/848e6bb8-517a-41b5-b95d-488c9c959c37" />
+
 **Fungsi:**  
 Berfungsi untuk **mengatur struktur menu aplikasi**, termasuk urutan, ikon, warna, dan hubungan antar menu (parent–child).
 
@@ -137,6 +160,8 @@ Berfungsi untuk **mengatur struktur menu aplikasi**, termasuk urutan, ikon, warn
 ---
 
 ### 🧾 6. Menu Editor
+<img width="1102" height="576" alt="image" src="https://github.com/user-attachments/assets/1c4cae3c-4238-4cb7-b72b-d14283a8bf4b" />
+
 **Fungsi:**  
 Digunakan untuk **menambahkan atau mengedit menu** dari halaman Menu Management.  
 Merupakan **form input lanjutan** untuk menentukan detail menu seperti ikon, warna, dan status aktif.
@@ -152,12 +177,16 @@ Merupakan **form input lanjutan** untuk menentukan detail menu seperti ikon, war
 ### 🔄 Alur Keseluruhan Sistem UI
 1. **Login** → Akses awal pengguna ke sistem.  
 2. **Dashboard** → Pusat navigasi utama.  
-3. **Role Management** → Atur hak akses pengguna.  
-4. **User Management** → Atur data akun pengguna.  
+3. **User Management** → Atur data akun pengguna.
+4. **Role Management** → Atur hak akses pengguna.   
 5. **Menu Management** → Atur struktur navigasi aplikasi.  
 6. **Menu Editor** → Tambah atau ubah menu baru.
 
 ---
+
+<div align="center">
+Made with ❤️ by Nurul Aisyah
+</div>
 
 📘 **Kesimpulan:**  
 Semua tampilan saling terhubung dan membentuk sistem manajemen berbasis web yang terstruktur.  
