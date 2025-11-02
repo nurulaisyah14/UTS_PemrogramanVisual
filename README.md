@@ -31,13 +31,13 @@ Pastikan environment kamu sudah memiliki:
 
 ---
 
-## ⚙️ 1. Setup Database
+#### ⚙️ 1. Setup Database
 
-### 🗄️ SQL Server
+#### 🗄️ 2. SQL Server
 Buat database baru atau restore dari file backup `.bak`:
 
 
-🌐 3. Deploy ke IIS
+#### 🌐 3. Deploy ke IIS
 Buka IIS Manager
 
 Tambahkan Application Pool
@@ -62,12 +62,12 @@ icacls "C:\inetpub\wwwroot\cakecute" /grant "IIS AppPool\CakecutePool":(OI)(CI)M
 Jalankan website dan akses di browser:
 👉 http://localhost:8090/app#/
 
-🗃️ 4. Backup & Restore
+#### 🗃️ 4. Backup & Restore
 Jenis	Perintah
 SQL Server	BACKUP DATABASE CakecuteDB TO DISK='C:\backup\Cakecute.bak'
 MongoDB	mongodump --db cakecute_db -o C:\backup\
 
-🧾 5. Checklist Deploy
+#### 🧾 5. Checklist Deploy
  .NET Hosting Bundle terinstall
 
  IIS App Pool & Site aktif (port 8090)
@@ -87,7 +87,8 @@ Berikut adalah penjelasan fungsi dari setiap tampilan (slide) pada aplikasi berb
 ---
 
 ### 🖼️ 1. Halaman Login
-<img width="987" height="423" alt="image" src="https://github.com/user-attachments/assets/7b165bf1-75b7-4b8d-85b7-5fc5ce789eff" />
+<img width="1219" height="520" alt="image" src="https://github.com/user-attachments/assets/7cc75d59-3417-4ded-ae60-eb5882858a75" />
+
 
 **Fungsi:**  
 Halaman ini berfungsi sebagai **gerbang utama** bagi pengguna untuk masuk ke sistem.  
@@ -103,7 +104,9 @@ Sistem akan memverifikasi kredensial ke database sebelum mengizinkan akses.
 ---
 
 ### 🏠 2. Dashboard
-<img width="1102" height="499" alt="image" src="https://github.com/user-attachments/assets/01b2bfe4-ac40-486d-a467-86fdf8fcb537" />
+<img width="1361" height="615" alt="image" src="https://github.com/user-attachments/assets/766eeb22-6acc-4ee4-8824-6aa78256fac1" />
+
+
 
 **Fungsi:**  
 Dashboard berfungsi sebagai **halaman utama setelah login berhasil**, tempat pengguna melihat ringkasan sistem dan mengakses menu lain.  
