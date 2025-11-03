@@ -10,6 +10,8 @@ Made with ❤️ by Nurul Aisyah
 | **NIM**         | 312310476             |
 | **Kelas**       | TI.23.A.5             |
 | **Mata Kuliah** | Pemrograman Visual |
+| **Link Youtube** | https://youtu.be/VhA76W9E9sI |
+
 
 # 📌 Tugas UTS
 # 🍰 Cakecute — Deployment & Setup Guide
